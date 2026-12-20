@@ -21,7 +21,7 @@ public class Task_17_12_26_Operators2 {
 		System.out.println("Enter B value: ");
 		int b=sc.nextInt();
 		
-		//swaping two varibales using bitwise & and | operators
+		//swaping two varibales using bitwise & and | operators 
 		System.out.println("values before swapping"+"a: "+a+" "+"b: "+b);
 		a=a^b;
 		b=a^b;
