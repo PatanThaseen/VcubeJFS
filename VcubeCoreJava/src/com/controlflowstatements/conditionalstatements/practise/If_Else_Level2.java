@@ -20,7 +20,7 @@ Level 2: Operators and Multiple Conditions (11–20)
 19. Write a program to check whether a number is outside the range 50 to 100.
 
 20. Write a program to check whether a student is eligible for an examination. Attendance must be at least 75% and internal marks must be at least 20. */
-public class Level2 {
+public class If_Else_Level2 {
 
 	public static void main(String[] args) {
 		//11. Write a program to check whether a number is divisible by both 5 and 11.

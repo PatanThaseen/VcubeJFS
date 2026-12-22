@@ -18,7 +18,7 @@ package com.controlflowstatements.conditionalstatements.practise;
 49. Write a program to check whether a student is eligible for admission. Mathematics marks must be at least 60, Physics marks at least 50, Chemistry marks at least 50, and the total of all three subjects must be at least 180.
 
 50. Write a program to check whether a given date is valid. Accept day, month, and year as inputs. Consider leap years and the different number of days in each month.
-*/public class Level5 {
+*/public class If_Else_Level5 {
 
 	public static void main(String[] args) {
 //		41. Write a program to check whether a given integer is within the range -100 to 100, including both boundaries.

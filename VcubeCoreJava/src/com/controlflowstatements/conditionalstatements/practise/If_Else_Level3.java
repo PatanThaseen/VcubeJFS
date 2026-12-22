@@ -20,7 +20,7 @@ package com.controlflowstatements.conditionalstatements.practise;
 29. Write a program to check whether a number is a multiple of 10 but not a multiple of 20.
 
 30. Write a program to check whether a student qualifies for a scholarship. The student must score at least 90% and family annual income must be below ₹3,00,000.*/
-public class Level3 {
+public class If_Else_Level3 {
 
 	public static void main(String[] args) {
 //		21. Write a program to check whether a given number is a two-digit number or not. Consider negative two-digit numbers too.

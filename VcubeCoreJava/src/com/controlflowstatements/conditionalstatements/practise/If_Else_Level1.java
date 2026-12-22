@@ -20,7 +20,7 @@ package com.controlflowstatements.conditionalstatements.practise;
 
 10. Write a program to check whether a number is divisible by 5 or not.*/
 
-public class Level1 {
+public class If_Else_Level1 {
 
 	public static void main(String[] args) {
 		// 1.done in lab

@@ -18,7 +18,7 @@ package com.controlflowstatements.conditionalstatements.practise;
 39. Write a program to check whether a person is eligible for a senior citizen discount. The age must be 60 or above.
 
 40. Write a program to calculate a cab fare. If the distance is 10 km or less, charge ₹100; otherwise, charge ₹15 per km for the entire distance.*/
-public class Level4 {
+public class If_Else_Level4 {
 
 	public static void main(String[] args) {
 //		31. Write a program to calculate a discount on a shopping bill. 
