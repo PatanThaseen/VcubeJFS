@@ -4,7 +4,27 @@ import java.util.Scanner;
 
 public class Level2 {
 
-	boolean isPrime;
+	static boolean isPrimeNum(int n) {
+		boolean isPrime=true;
+
+		if(n<=1) {
+			return false;
+		}
+		else {
+			//*important*
+			// here we have written i=2 because we want to start checking from 3,as initially the loop 
+			// condition turns to false in 1st iteration when 2<2 and the isPrime var is still true, so 2 is prime
+			// and starts checking from 3 to n-1 
+			// because n%n==0 will be true so we want to skip the number dividing with itself and diving with 1 so we start with 2 and end with n-1
+			
+			for(int i=2;i<n;i++) {
+				if(n%i==0) {
+					isPrime=false;
+				}	
+			}
+		}
+		return isPrime;
+	}
 
 	public static void main(String[] args) {
 		Scanner sc=new Scanner(System.in);
@@ -47,64 +67,58 @@ public class Level2 {
 		for (int i = 1; i <= 10; i++) {
 		    sum = sum + i;
 		}
-		double average=sum/10;
+		double average=sum/10.0;
 		System.out.println("Average is: "+average);
 		
 		// 17. Find the largest number among N user-entered numbers.
-		int max=0;
-		for(int i=0;i<10;i++) {
-			System.out.println("Enter a number: ");
-			int num=sc.nextInt();
-			if(num>max) {
-				max=num;
-			}
-		}
-		System.out.println("largest number among 10 user-entered numbers is: "+max);
-		// 18. Find the smallest number among N user-entered numbers.
-		int min=0;
-		for(int i=0;i<10;i++) {
-			System.out.println("Enter a number: ");
-			int num=sc.nextInt();
-			if(num<min) {
-				min=num;
-			}
-		}
-		System.out.println("Smallest number among 10 user-entered numbers is: "+min);
-		//	19. Check whether a number is prime.
-		int number=5;
-		boolean isPrime=true;
+		System.out.print("How many numbers? ");
+		int n3 = sc.nextInt();
 
-		if(number<=1) {
-			System.out.println("Not a prime number");
+		System.out.print("Enter number 1: ");
+		int max = sc.nextInt(); // First number becomes initial max
+
+		for (int i = 2; i <= n3; i++) {
+		    System.out.print("Enter number " + i + ": ");
+		    int num = sc.nextInt();
+
+		    if (num > max) {
+		        max = num;
+		    }
 		}
-		else {
-			for(int i=2;i<number;i++) {
-				if(number%i==0) {
-					isPrime=false;
-				}	
-			}
-			if(isPrime) {			
-				System.out.println(number+" is a prime number");
-			}
-			else {
-				System.out.println(number+" is a not prime number");
-			}
+
+		System.out.println("Largest number: " + max);
+		// 18. Find the smallest number among N user-entered numbers.
+		System.out.print("How many numbers? ");
+		int n2 = sc.nextInt();
+
+		System.out.print("Enter number 1: ");
+		int min = sc.nextInt(); // First number becomes initial min
+
+		for (int i = 2; i <= n2; i++) {
+		    System.out.print("Enter number " + i + ": ");
+		    int num = sc.nextInt();
+		    
+		    if (num < min) {
+		        min = num;
+		    }
 		}
-		
+
+		System.out.println("Smallest number: " + min);
+		// 19. Check whether a number is prime.
+		int n5=sc.nextInt();
+		System.out.println(isPrimeNum(n5));
 		
 		// 20. Print all prime numbers between 1 and N.
-		int start=10,end=50;
-		for(int i=start;i<=end;i++) {
-			int c=0;
-			for(int j=2;j<=i;j++) {
-				if(i%j==0) {
-					c++;
-				}
-				if(c==2) {
-					System.out.println(i);
-				}
+		System.out.println("Enter the end number");
+		int n6=sc.nextInt();
+		for(int i=1;i<=n6;i++) {
+			if(isPrimeNum(i)) {
+				System.out.println(i+"is prime");
 			}
 		}
+		
+		
+		
 	}
 
 }
